@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Real portfolio</title>
+<style>
+#loader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: black;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.spinner {
+  width: 60px;
+  height: 60px;
+  border: 6px solid #ccc;
+  border-top: 6px solid red;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  100% {
+    transform: rotate(360deg);
+    }
+  }
+body{
+background-image:url("Images/A2.jpg");
+background-size: cover;
+background-repeat:no-repeat;
+background-position: center ;
+}
+nav{
+  background-color: rgba(0,0,0,0.7);
+  padding: 15px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+}
+nav a{
+  color: yellow;
+  text-decoration: none;
+  margin: 15px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+nav a:hover{
+  color: red;
+}
+h1{
+text-align: center;
+color: blue ;
+}
+h2{
+color: brown;
+}
+.Mood{
+padding:20px;
+margin:20px;
+background-color:grey;
+border-radius:12px;
+}
+.Wealth{
+color: white ;
+}
+  
+</style>
+  </head>
+<body>
+  <div id="loader">
+  <div class="spinner"></div>
+  <p>Loading...</p>
+</div>
+        <nav>
+     <a href="index.html">HOME</a>
+     <a href="career.html">CAREER</a>
+     <a href="lifestyle.html">LIFESTYLE</a>
+     <a href="contact.html">CONTACT</a>
+</nav>
+
+<p>
+<h1>WELCOME TO MY PORTFOLIO</h1>
+</p>
+<h1>LET'S MOVE DEEP INTO THE WORLD OF CODING
+BUILT AND DEPLOYED TOGETHER</h1>
+<ul>
+<h2>PAGE 1: SITE INTERVERSE</h2>
+<h2>PAGE 2: DEEP INTERVERSE</h2>
+</ul>
+<div class="Mood">
+<h1>RICHIE BIO</h1>
+
+<h3>
+<ul>
+       <li>WEB DEVELOPER</li>
+       <li>CONTENT CREATOR</li>
+       <li>TECH GLITCH</li>
+       <li>EDITING</li>
+       <li>AFFILIATE MARKETING</li>
+       <li>GAMING</li>
+       <li>PROMOTIONS</li>
+ </ul></h3>
+</div>
+  
+<h1>WEALTH AND ACHIEVEMENT</h1>  
+ <div class="Wealth">
+<h3><ul>
+        <li>BUILT PROFESSIONAL WEBSITE</li>
+        <li>LEARN HTML AND CSS</li>
+        <li>GROWING DIGITAL SKILLS</li>
+        <li>FUTURE ENTREPRENEUR</li>
+    </ul></h3>
+  </div>
+     <nav>
+     <a href="index.html">HOME</a>
+     <a href="career.html">CAREER</a>
+     <a href="lifestyle.html">LIFESTYLE</a>
+     <a href="contact.html">CONTACT</a>
+</nav>
+  
+<script>
+  window.addEventListener("load", function () {
+    const loader = document.getElementById("loader");
+    loader.style.display = "none";
+  });
+</script>
+  
+
+</body>
+  </html>
